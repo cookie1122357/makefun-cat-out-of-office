@@ -1,10 +1,13 @@
-"""Cat's Out-of-Office entry (v1 draft)."""
+"""Cat's Out-of-Office entry.
+
+Final auto-reply: clean laundry, treats via the void, blame the dog.
+"""
 
 import os
 
 LINE = (
-    "Out of Office. I am currently asleep on clean laundry. For urgent "
-    "treats, scream into the void until my human feeds me."
+    "Out of office: asleep on clean laundry. For treats, scream into "
+    "the void. Any suspicious activity was the dog."
 )
 
 LIMIT = 200
